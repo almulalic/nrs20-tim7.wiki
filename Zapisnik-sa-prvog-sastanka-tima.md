@@ -7,5 +7,4 @@
 * Raspodjela zadataka i obaveza članova unutar tima
 * Donesena pitanja za intervju
 
-
-
+> Molim vas da dopunite zapisnik sa informacijom šta ste odlučili o svakoj od ovih tačaka.
