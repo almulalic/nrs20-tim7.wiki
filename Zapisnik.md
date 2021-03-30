@@ -38,7 +38,7 @@
 * **Web Frontend -** React JS
 * **Desktop aplikacija -** Java FX
 * **Touchpanel -** Java FX
-* **Web API -** Node JS (Type ORM)
+* **Web API -** Node JS (NestJS & Type ORM)
 * **Baza podataka -** MySQL
 * **Dodatne integracije:** ChatBot ili Viber/SMS rezervacija
 * **Reporting Service -** Jasper 
