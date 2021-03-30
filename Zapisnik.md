@@ -20,7 +20,7 @@
 
 
 # Sastanak 2 - 30.03.2021
-## **Na ovom sastanku su bili prisutni svi članovi tima.**
+### **Na ovom sastanku su bili prisutni svi članovi tima.**
 
 ## Tačke dnevnog reda:
 * Dodano pojašnjenje odluka iz prethodne sedmice
