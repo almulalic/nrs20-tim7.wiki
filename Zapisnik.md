@@ -22,7 +22,7 @@
 # Sastanak 2 - 30.03.2021
 ### **Na ovom sastanku su bili prisutni svi članovi tima.**
 
-## _Tačke dnevnog reda:_
+## **_Tačke dnevnog reda:_**
 * Dodano pojašnjenje odluka iz prethodne sedmice
 * Čitanje i razmatranje odgovora na pitanja postavljenih u intervju te pravljenje detaljnijeg plana za raspodjelu zadataka
 * Odlučeno je da će biti korištena Scrum agilna metodologija razvoja softvera
