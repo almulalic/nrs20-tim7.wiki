@@ -3,8 +3,9 @@
 ## Tačke dnevnog reda:
 * Kreiranje repozitorija
 * Kreiranje wiki stranice
-* Podjeljeni zadaci i obeze članovima
 * Raspodjela zadataka i obaveza članova unutar tima
 * Donesena pitanja za intervju
 
+- Repozitorij je kreiran na ovom account-u, wiki stranica je inicijalizovana i dodana su pitanja za intervju, zadaci su podjeljeni među članovima te se lista podjele nalazi ispod, pitanja za intervju formirana i dodana na wiki stranicu.
+ 
 > Molim vas da dopunite zapisnik sa informacijom šta ste odlučili o svakoj od ovih tačaka.
