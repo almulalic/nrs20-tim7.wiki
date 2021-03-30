@@ -1,3 +1,4 @@
+# Sastanak 1 - 22.03.2021
 ## **Na ovom sastanku su bili prisutni svi članovi tima.**
 
 ## Tačke dnevnog reda:
@@ -13,3 +14,11 @@
 * JavaFX Fat Aplikacija: Andreja Vujčić, Ilma Kulovac
 
 > Molim vas da dopunite zapisnik sa informacijom šta ste odlučili o svakoj od ovih tačaka.
+
+
+# Sastanak 2 - 30.03.2021
+## **Na ovom sastanku su bili prisutni svi članovi tima.**
+
+## Tačke dnevnog reda:
+* Čitanje i razmatranje odgovora na pitanja postavljenih u intervju te pravljenje detaljnijeg plana za raspodjelu zadataka
+* 
