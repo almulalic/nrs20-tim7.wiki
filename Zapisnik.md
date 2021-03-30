@@ -10,6 +10,6 @@
 
 * Back-end: Almir Mulalić, Nadir Kalajdžić
 * Front-end Web App: Emir Skalonjić, Muhamed Šošić
-* JavaFX Fat Aplikacija: Andreja Vujčić, Nadir Kalajdžić
+* JavaFX Fat Aplikacija: Andreja Vujčić, Ilma Kulovac
 
 > Molim vas da dopunite zapisnik sa informacijom šta ste odlučili o svakoj od ovih tačaka.
