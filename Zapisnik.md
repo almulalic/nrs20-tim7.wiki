@@ -1,6 +1,6 @@
 # Sastanak 1 - 22.03.2021
-## **Na ovom sastanku su bili prisutni svi članovi tima.**
-
+### **Na ovom sastanku su bili prisutni svi članovi tima.**
+ 
 ## Tačke dnevnog reda:
 * Kreiranje repozitorija
 * Kreiranje wiki stranice
