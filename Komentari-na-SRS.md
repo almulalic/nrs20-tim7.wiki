@@ -1,0 +1,1 @@
+Napisano je samo poglavlje 1 uz dosta nedostataka, ne može se smatrati da je tim na vrijeme kreirao SRS dokument.
