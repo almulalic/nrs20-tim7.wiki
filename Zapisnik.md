@@ -1,4 +1,4 @@
-# Sastanak 1 - 22.03.2021
+# Sastanak 1 - 22.03.2021 - 18:00 do 21:00
 ### **Na ovom sastanku su bili prisutni svi članovi tima.**
  
 ## _Tačke dnevnog reda:_
@@ -19,7 +19,7 @@
 > Molim vas da dopunite zapisnik sa informacijom šta ste odlučili o svakoj od ovih tačaka.
 
 
-# Sastanak 2 - 30.03.2021
+# Sastanak 2 - 30.03.2021 - 18:00 do 20:30
 ### **Na ovom sastanku su bili prisutni svi članovi tima.**
 
 ## _Tačke dnevnog reda:_
@@ -43,4 +43,18 @@ Pošto je metodologija SCRUM, izabran je i SCRUM master a to je: Mulalić Almir 
 * **Web API -** Node JS (NestJS & Type ORM)
 * **Baza podataka -** MySQL
 * **Dodatne integracije:** ChatBot ili Viber/SMS rezervacija
-* **Reporting Service -** Jasper 
+* **Reporting Service -** Jasper
+
+# Sastanak 3 - 05.04.2021 - 21:00 do 22:45
+### **Na ovom sastanku su bili prisutni svi članovi tima osim Emira Skalonjića koji je opravdano odsustvovao.**
+
+## _Tačke dnevnog reda:_
+* Diskutovane greške koje su napravljene za SRS dokument
+* Čitanje i diskutovanje komentara profesora/tutora
+* Napraviti strukturu tzvn "backbone" SRS dokumenta
+* Dodati djelove SRS dokumenta koji su prethodno nedostajali
+* Dodati taskove na kanban boardu i dodjeliti ih članovima
+* Diskutovati ponuđena rješenja za hosting
+
+## _Zaključak nakon sastanka:_ ##
+- Na početku smo diskutovali greške koje smo uradili prilikom pisanja prve verzije SRS dokumenta. Nakon konsultacija sa kolegama uvidjeli smo da smo trebali napisati puno više SRS materijala te smo odlučili da na ovom sastanku podjelimo zadatke. Na osnovu nekoliko primjera SRS dokumenta napravili smo osnovna poglavlja i prilagodili ih našem projektu. Svaki član tima je dobio otprilike isti dio posla te je dogovor da se sve napiše do srijede navečer. Nakon dodavanja novih poglavlja smatramo da SRS dokument, za sada, ima potpuniju strukturu i da nam pruža dobru osnovu za nadograđivanje. Taskovi su preneseni na KanBan board sa detaljnim opisima poglavlja koja trebaju biti napisana. Zbog tehničkih problema sastanak smo počeli tek u 21:00, a i zbog odusutva jednog člana, odlučili smo odluku o hostingu donjeti na sutrašnjem sastanku (06.04.2020) koji je takođe zakazan za 21:00. Na njemu ćemo pregledati napredak rada na SRS dokumentu te ćemo zajednički donjeti odluku o hostingu koji svima odgovara.
