@@ -58,3 +58,16 @@ Pošto je metodologija SCRUM, izabran je i SCRUM master a to je: Mulalić Almir 
 
 ## _Zaključak nakon sastanka:_ ##
 - Na početku smo diskutovali greške koje smo uradili prilikom pisanja prve verzije SRS dokumenta. Nakon konsultacija sa kolegama uvidjeli smo da smo trebali napisati puno više SRS materijala te smo odlučili da na ovom sastanku podjelimo zadatke. Na osnovu nekoliko primjera SRS dokumenta napravili smo osnovna poglavlja i prilagodili ih našem projektu. Svaki član tima je dobio otprilike isti dio posla te je dogovor da se sve napiše do srijede navečer. Nakon dodavanja novih poglavlja smatramo da SRS dokument, za sada, ima potpuniju strukturu i da nam pruža dobru osnovu za nadograđivanje. Taskovi su preneseni na KanBan board sa detaljnim opisima poglavlja koja trebaju biti napisana. Zbog tehničkih problema sastanak smo počeli tek u 21:00, a i zbog odusutva jednog člana, odlučili smo odluku o hostingu donjeti na sutrašnjem sastanku (06.04.2020) koji je takođe zakazan za 21:00. Na njemu ćemo pregledati napredak rada na SRS dokumentu te ćemo zajednički donjeti odluku o hostingu koji svima odgovara.
+
+# Sastanak 4 - 06.04.2021 - 21:00 do 00:00
+### **Na ovom sastanku su bili prisutni svi članovi tima.**
+
+## _Tačke dnevnog reda:_
+* Pregledati dosadašnji rad na SRS dokumentu
+* Formirati i izmjeniti (po potrebi) strukturu dokomenta
+* Konsulotvati se za oređena poglavlja i izraditi plan za dijagrame
+* Odabrati cloud hosting
+* Napraviti cloud hosting mašinu, inicijalizirati linux te dodati osnovne softverske pakete
+
+## _Zaključak nakon sastanka:_ ##
+- Na početku smo diskutovali i pregledali dosadašnji napredak na SRS dokumentu. Uvidjeli smo da napredujemo dobro i da je svaki član izvršio skoro čitavo zaduženje. Razgovarali smo o strukturi dokumenta te da li ona ima grešaka te smo ustanovili da trenutno nemamo potrebe mjenjati strukturu dokemnta. Razgovarali smo o samom projektu kako bi svi shvatili kako aplikacija radi, te informacije su bile naročito potreben za poglavlja 2. i 3. Za cloud host providera smo izabrali **Google Cloud Compute Engine** zbog jednostavnog interfejsa i većeg kredita za rad. Prvobitno smo inicijalizirali virtualno mašinu te na nju instalirali linux. Do kraja roka planiramo napravit SSH keys za pristup te instalirati osnovni softver za razvoj softvera. Task je dodan na kanban board.
