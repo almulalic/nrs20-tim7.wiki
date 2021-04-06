@@ -40,7 +40,7 @@ Pošto je metodologija SCRUM, izabran je i SCRUM master a to je: Mulalić Almir 
 * **Web Frontend -** React JS
 * **Desktop aplikacija -** Java FX
 * **Touchpanel -** Java FX
-* **Web API -** Node JS (NestJS & Type ORM)
+* **Web API -** ASP .NET (Entity Framework)
 * **Baza podataka -** MySQL
 * **Dodatne integracije:** ChatBot ili Viber/SMS rezervacija
 * **Reporting Service -** Jasper
