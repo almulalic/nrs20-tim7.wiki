@@ -1,23 +1,50 @@
-# Sastanak 1 - 22.03.2021 - 18:00 do 21:00
+# Sastanak 5 - 11.04.2021 - 21:00 do 22:30
 ### **Na ovom sastanku su bili prisutni svi članovi tima.**
- 
-## _Tačke dnevnog reda:_
-* Kreiranje repozitorija
-* Kreiranje wiki stranice
-* Raspodjela zadataka i obaveza članova unutar tima
-* Donesena pitanja za intervju
 
+## _Tačke dnevnog reda:_
+* Pregledati dosadašnji rad na SRS dokumentu
+* Raspodjela zadataka na osnovu komentara za unaprijeđenje SRS dokumenta
+* Podjela zadataka za crtanje dijagrama
+* Podjela i dikustovanje o alatima za podešavanje servera za rad
 
 ## _Zaključak nakon sastanka:_ ##
-- Repozitorij je kreiran na ovom account-u, wiki stranica je inicijalizovana i dodana su pitanja za intervju, zadaci su podjeljeni među članovima te se lista podjele nalazi ispod, pitanja za intervju formirana i dodana na wiki stranicu.
+- Na početku smo pregledali odgovore na pitanja i raspodjelili zadatke za ispravku SRS dokumenta. Takođe svaki član je dobio zadatak da provjeri gramatiku i pravopis u SRS dokumentu. Definisani su preostali dijagrami aktivnosti te su dodjeljeni članovima za rad. Dogovoreni su paketi i alati za rad koji trebaju biti instalirani na server. Svaki član je pristupio svom računu na google cloud-u. Dogovoren je još jedan sastanak za 2 dana.
 
-* **Back-end:** Almir Mulalić, Nadir Kalajdžić
-* **Front-end Web App:** Emir Skalonjić, Muhamed Šošić
-* **JavaFX Fat Aplikacija:** Andreja Vujčić, Ilma Kulovac
-* **Ostale komponente (Jasper, Integracija):** Po dogovoru (TBD)
+**Alati/Paketi koji se trebaju instalirati:**
+* Git server - GOGS 
+* Jenkins
+* MSSQL baza podataka
+* DotNet entity framework paketi
+* NPM package manager 
+* Java 15 kao i JavaFX
+* Ostali potrebni paketi za React, Dotnet i java frameworke koji će biti definisani tokom instalacije (u zavisnosti od činjenice da li će sve raditi)
 
-> Molim vas da dopunite zapisnik sa informacijom šta ste odlučili o svakoj od ovih tačaka.
+# Sastanak 4 - 06.04.2021 - 21:00 do 00:00
+### **Na ovom sastanku su bili prisutni svi članovi tima.**
 
+## _Tačke dnevnog reda:_
+* Pregledati dosadašnji rad na SRS dokumentu
+* Formirati i izmjeniti (po potrebi) strukturu dokomenta
+* Konsulotvati se za oređena poglavlja i izraditi plan za dijagrame
+* Odabrati cloud hosting
+* Napraviti cloud hosting mašinu, inicijalizirati linux te dodati osnovne softverske pakete
+
+# Sastanak 3 - 05.04.2021 - 21:00 do 22:45
+### **Na ovom sastanku su bili prisutni svi članovi tima osim Emira Skalonjića koji je opravdano odsustvovao.**
+
+## _Tačke dnevnog reda:_
+* Diskutovane greške koje su napravljene za SRS dokument
+* Čitanje i diskutovanje komentara profesora/tutora
+* Napraviti strukturu tzvn "backbone" SRS dokumenta
+* Dodati djelove SRS dokumenta koji su prethodno nedostajali
+* Dodati taskove na kanban boardu i dodjeliti ih članovima
+* Diskutovati ponuđena rješenja za hosting
+
+## _Zaključak nakon sastanka:_ ##
+- Na početku smo diskutovali greške koje smo uradili prilikom pisanja prve verzije SRS dokumenta. Nakon konsultacija sa kolegama uvidjeli smo da smo trebali napisati puno više SRS materijala te smo odlučili da na ovom sastanku podjelimo zadatke. Na osnovu nekoliko primjera SRS dokumenta napravili smo osnovna poglavlja i prilagodili ih našem projektu. Svaki član tima je dobio otprilike isti dio posla te je dogovor da se sve napiše do srijede navečer. Nakon dodavanja novih poglavlja smatramo da SRS dokument, za sada, ima potpuniju strukturu i da nam pruža dobru osnovu za nadograđivanje. Taskovi su preneseni na KanBan board sa detaljnim opisima poglavlja koja trebaju biti napisana. Zbog tehničkih problema sastanak smo počeli tek u 21:00, a i zbog odusutva jednog člana, odlučili smo odluku o hostingu donjeti na sutrašnjem sastanku (06.04.2020) koji je takođe zakazan za 21:00. Na njemu ćemo pregledati napredak rada na SRS dokumentu te ćemo zajednički donjeti odluku o hostingu koji svima odgovara.
+
+## _Zaključak nakon sastanka:_ ##
+- Na početku smo diskutovali i pregledali dosadašnji napredak na SRS dokumentu. Uvidjeli smo da napredujemo dobro i da je svaki član izvršio skoro čitavo zaduženje. Razgovarali smo o strukturi dokumenta te da li ona ima grešaka te smo ustanovili da trenutno nemamo potrebe mjenjati strukturu dokemnta. Razgovarali smo o samom projektu kako bi svi shvatili kako aplikacija radi, te informacije su bile naročito potreben za poglavlja 2. i 3. Za cloud host providera smo izabrali **Google Cloud Compute Engine** zbog jednostavnog interfejsa i većeg kredita za rad. Prvobitno smo inicijalizirali virtualno mašinu te na nju instalirali linux. Do kraja roka planiramo napravit SSH keys za pristup te instalirati osnovni softver za razvoj softvera. Task je dodan na kanban board.
 
 # Sastanak 2 - 30.03.2021 - 18:00 do 20:30
 ### **Na ovom sastanku su bili prisutni svi članovi tima.**
@@ -45,50 +72,21 @@ Pošto je metodologija SCRUM, izabran je i SCRUM master a to je: Mulalić Almir 
 * **Dodatne integracije:** ChatBot ili Viber/SMS rezervacija
 * **Reporting Service -** Jasper
 
-# Sastanak 3 - 05.04.2021 - 21:00 do 22:45
-### **Na ovom sastanku su bili prisutni svi članovi tima osim Emira Skalonjića koji je opravdano odsustvovao.**
-
-## _Tačke dnevnog reda:_
-* Diskutovane greške koje su napravljene za SRS dokument
-* Čitanje i diskutovanje komentara profesora/tutora
-* Napraviti strukturu tzvn "backbone" SRS dokumenta
-* Dodati djelove SRS dokumenta koji su prethodno nedostajali
-* Dodati taskove na kanban boardu i dodjeliti ih članovima
-* Diskutovati ponuđena rješenja za hosting
-
-## _Zaključak nakon sastanka:_ ##
-- Na početku smo diskutovali greške koje smo uradili prilikom pisanja prve verzije SRS dokumenta. Nakon konsultacija sa kolegama uvidjeli smo da smo trebali napisati puno više SRS materijala te smo odlučili da na ovom sastanku podjelimo zadatke. Na osnovu nekoliko primjera SRS dokumenta napravili smo osnovna poglavlja i prilagodili ih našem projektu. Svaki član tima je dobio otprilike isti dio posla te je dogovor da se sve napiše do srijede navečer. Nakon dodavanja novih poglavlja smatramo da SRS dokument, za sada, ima potpuniju strukturu i da nam pruža dobru osnovu za nadograđivanje. Taskovi su preneseni na KanBan board sa detaljnim opisima poglavlja koja trebaju biti napisana. Zbog tehničkih problema sastanak smo počeli tek u 21:00, a i zbog odusutva jednog člana, odlučili smo odluku o hostingu donjeti na sutrašnjem sastanku (06.04.2020) koji je takođe zakazan za 21:00. Na njemu ćemo pregledati napredak rada na SRS dokumentu te ćemo zajednički donjeti odluku o hostingu koji svima odgovara.
-
-# Sastanak 4 - 06.04.2021 - 21:00 do 00:00
+# Sastanak 1 - 22.03.2021 - 18:00 do 21:00
 ### **Na ovom sastanku su bili prisutni svi članovi tima.**
-
+ 
 ## _Tačke dnevnog reda:_
-* Pregledati dosadašnji rad na SRS dokumentu
-* Formirati i izmjeniti (po potrebi) strukturu dokomenta
-* Konsulotvati se za oređena poglavlja i izraditi plan za dijagrame
-* Odabrati cloud hosting
-* Napraviti cloud hosting mašinu, inicijalizirati linux te dodati osnovne softverske pakete
+* Kreiranje repozitorija
+* Kreiranje wiki stranice
+* Raspodjela zadataka i obaveza članova unutar tima
+* Donesena pitanja za intervju
 
 ## _Zaključak nakon sastanka:_ ##
-- Na početku smo diskutovali i pregledali dosadašnji napredak na SRS dokumentu. Uvidjeli smo da napredujemo dobro i da je svaki član izvršio skoro čitavo zaduženje. Razgovarali smo o strukturi dokumenta te da li ona ima grešaka te smo ustanovili da trenutno nemamo potrebe mjenjati strukturu dokemnta. Razgovarali smo o samom projektu kako bi svi shvatili kako aplikacija radi, te informacije su bile naročito potreben za poglavlja 2. i 3. Za cloud host providera smo izabrali **Google Cloud Compute Engine** zbog jednostavnog interfejsa i većeg kredita za rad. Prvobitno smo inicijalizirali virtualno mašinu te na nju instalirali linux. Do kraja roka planiramo napravit SSH keys za pristup te instalirati osnovni softver za razvoj softvera. Task je dodan na kanban board.
+- Repozitorij je kreiran na ovom account-u, wiki stranica je inicijalizovana i dodana su pitanja za intervju, zadaci su podjeljeni među članovima te se lista podjele nalazi ispod, pitanja za intervju formirana i dodana na wiki stranicu.
 
-# Sastanak 5 - 11.04.2021 - 21:00 do 22:30
-### **Na ovom sastanku su bili prisutni svi članovi tima.**
+* **Back-end:** Almir Mulalić, Nadir Kalajdžić
+* **Front-end Web App:** Emir Skalonjić, Muhamed Šošić
+* **JavaFX Fat Aplikacija:** Andreja Vujčić, Ilma Kulovac
+* **Ostale komponente (Jasper, Integracija):** Po dogovoru (TBD)
 
-## _Tačke dnevnog reda:_
-* Pregledati dosadašnji rad na SRS dokumentu
-* Raspodjela zadataka na osnovu komentara za unaprijeđenje SRS dokumenta
-* Podjela zadataka za crtanje dijagrama
-* Podjela i dikustovanje o alatima za podešavanje servera za rad
-
-## _Zaključak nakon sastanka:_ ##
-- Na početku smo pregledali odgovore na pitanja i raspodjelili zadatke za ispravku SRS dokumenta. Takođe svaki član je dobio zadatak da provjeri gramatiku i pravopis u SRS dokumentu. Definisani su preostali dijagrami aktivnosti te su dodjeljeni članovima za rad. Dogovoreni su paketi i alati za rad koji trebaju biti instalirani na server. Svaki član je pristupio svom računu na google cloud-u. Dogovoren je još jedan sastanak za 2 dana.
-
-**Alati/Paketi koji se trebaju instalirati:**
-* Git server - GOGS 
-* Jenkins
-* MSSQL baza podataka
-* DotNet entity framework paketi
-* NPM package manager 
-* Java 15 kao i JavaFX
-* Ostali potrebni paketi za React, Dotnet i java frameworke koji će biti definisani tokom instalacije (u zavisnosti od činjenice da li će sve raditi)
+> Molim vas da dopunite zapisnik sa informacijom šta ste odlučili o svakoj od ovih tačaka.
