@@ -84,7 +84,7 @@ Pošto je metodologija SCRUM, izabran je i SCRUM master a to je: Mulalić Almir 
 ## _Zaključak nakon sastanka:_ ##
 - Na početku smo pregledali odgovore na pitanja i raspodjelili zadatke za ispravku SRS dokumenta. Takođe svaki član je dobio zadatak da provjeri gramatiku i pravopis u SRS dokumentu. Definisani su preostali dijagrami aktivnosti te su dodjeljeni članovima za rad. Dogovoreni su paketi i alati za rad koji trebaju biti instalirani na server. Svaki član je pristupio svom računu na google cloud-u. Dogovoren je još jedan sastanak za 2 dana.
 
-Alati/Paketi koji se trebaju instalirati:
+**Alati/Paketi koji se trebaju instalirati:**
 * Git server - GOGS 
 * Jenkins
 * MSSQL baza podataka
