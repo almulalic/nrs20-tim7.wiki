@@ -71,3 +71,24 @@ Pošto je metodologija SCRUM, izabran je i SCRUM master a to je: Mulalić Almir 
 
 ## _Zaključak nakon sastanka:_ ##
 - Na početku smo diskutovali i pregledali dosadašnji napredak na SRS dokumentu. Uvidjeli smo da napredujemo dobro i da je svaki član izvršio skoro čitavo zaduženje. Razgovarali smo o strukturi dokumenta te da li ona ima grešaka te smo ustanovili da trenutno nemamo potrebe mjenjati strukturu dokemnta. Razgovarali smo o samom projektu kako bi svi shvatili kako aplikacija radi, te informacije su bile naročito potreben za poglavlja 2. i 3. Za cloud host providera smo izabrali **Google Cloud Compute Engine** zbog jednostavnog interfejsa i većeg kredita za rad. Prvobitno smo inicijalizirali virtualno mašinu te na nju instalirali linux. Do kraja roka planiramo napravit SSH keys za pristup te instalirati osnovni softver za razvoj softvera. Task je dodan na kanban board.
+
+# Sastanak 5 - 11.04.2021 - 21:00 do 22:30
+### **Na ovom sastanku su bili prisutni svi članovi tima.**
+
+## _Tačke dnevnog reda:_
+* Pregledati dosadašnji rad na SRS dokumentu
+* Raspodjela zadataka na osnovu komentara za unaprijeđenje SRS dokumenta
+* Podjela zadataka za crtanje dijagrama
+* Podjela i dikustovanje o alatima za podešavanje servera za rad
+
+## _Zaključak nakon sastanka:_ ##
+- Na početku smo pregledali odgovore na pitanja i raspodjelili zadatke za ispravku SRS dokumenta. Takođe svaki član je dobio zadatak da provjeri gramatiku i pravopis u SRS dokumentu. Definisani su preostali dijagrami aktivnosti te su dodjeljeni članovima za rad. Dogovoreni su paketi i alati za rad koji trebaju biti instalirani na server. Svaki član je pristupio svom računu na google cloud-u. Dogovoren je još jedan sastanak za 2 dana.
+
+Alati/Paketi koji se trebaju instalirati:
+* Git server - GOGS 
+* Jenkins
+* MSSQL baza podataka
+* DotNet entity framework paketi
+* NPM package manager 
+* Java 15 kao i JavaFX
+* Ostali potrebni paketi za React, Dotnet i java frameworke koji će biti definisani tokom instalacije (u zavisnosti od činjenice da li će sve raditi)
