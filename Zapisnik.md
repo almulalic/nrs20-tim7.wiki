@@ -1,4 +1,4 @@
-# Sastanak 5 - 14.04.2021 - 21:00 do 22:00
+# Sastanak 6 - 14.04.2021 - 21:00 do 22:00
 ### **Na ovom sastanku su bili prisutni svi članovi tima.**
 
 ## _Tačke dnevnog reda:_
