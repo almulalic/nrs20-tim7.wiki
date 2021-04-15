@@ -1,3 +1,14 @@
+# Sastanak 5 - 14.04.2021 - 21:00 do 22:00
+### **Na ovom sastanku su bili prisutni svi članovi tima.**
+
+## _Tačke dnevnog reda:_
+* Upoznavanje članova sa 3 integracije na web serveru
+* Kreiranje korisničkih računa
+
+## _Zaključak nakon sastanka:_ ##
+- Na ovom sastanku, tim se okupio sa ciljem uvida u napredak razvoja servera i platformi vezanih sa isti. Članovi su napravili svoje korisničke račune te se upoznali sa radom i orkuženjem (koje je i od ranije poznato).
+
+
 # Sastanak 5 - 11.04.2021 - 21:00 do 22:30
 ### **Na ovom sastanku su bili prisutni svi članovi tima.**
 
