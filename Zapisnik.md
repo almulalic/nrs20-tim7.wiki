@@ -1,3 +1,18 @@
+# Sastanak 7 - 25.04.2021 - 12:00 do 14:00
+### **Na ovom sastanku su bili prisutni svi članovi tima.**
+
+## _Tačke dnevnog reda:_
+* Raspodjela zadataka iz projektnog zadatka 5
+* Diskusija o funkcionalnostima koje će biti implementirane u ovom projektnom zadatku
+* Rješavanje problema pristupa SSH serveru i/ili ispravka imena
+
+## _Zaključak nakon sastanka:_ ##
+- Na ovom sastanku, tim se okupio sa sa ciljem raspodjele zadataka iz projektnog zadatka 5. Nakon diskusije o funkcionalnostima koje smatramo bitnim za svaki segment apikacije došli smo da zaključka da ćemo za početak implementirati naredne funkcionalnosti kao i testove za iste:
+* Web - Lista aktivnih filmova kao i njihovo filtriranje
+* Desktop - Meni za narudžbe
+* Web API - API za narudžbe
+Članovima su raspodjeljeni zadaci i isti će biti uneseni u kanban board. Svi članovi su ponovo pristupili serveru preko SSH i nadamo se da su sada rješeni svi problemi pristupa.
+
 # Sastanak 6 - 14.04.2021 - 21:00 do 22:00
 ### **Na ovom sastanku su bili prisutni svi članovi tima.**
 
