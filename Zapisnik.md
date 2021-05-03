@@ -8,9 +8,9 @@
 ## _Zaključak nakon sastanka:_ ##
 - Na ovom sastanku, tim se okupio sa sa ciljem raspodjele zadataka iz projektnog zadatka 6. Nakon što smo provjerili sve repozitorije i uvidjeli da nema kritičnih grešaka, odlučili smo raspodjeliti zadatke za ovaj projektni zadatak.
 
-Backend: Završiti implementaciju kontrolera i serivsa narudžbi i karata kao i implementacije JWT tokena
-Frontend: Projekat početi pisat u Reactu i koristiti ponuđene dizajn elemente
-Desktop App: Implementirati ostatak interfejsa za narudžbe i karte kako bi se što prije mogao uvezati sa API-om
+* Backend: Završiti implementaciju kontrolera i serivsa narudžbi i karata kao i implementacije JWT tokena
+* Frontend: Projekat početi pisat u Reactu i koristiti ponuđene dizajn elemente
+* Desktop App: Implementirati ostatak interfejsa za narudžbe i karte kako bi se što prije mogao uvezati sa API-om
 
 Taskovi su dodani u Issues folder te su članovi obavješteni o svojim zadacima.
 
