@@ -1,3 +1,19 @@
+# Sastanak 9 - 09.04.2021 - 18:00 do 20:00
+### **Na ovom sastanku su bili prisutni svi članovi tima.**
+
+## _Tačke dnevnog reda:_
+* Raspodjela zadataka iz projektnog zadatka 7
+* Pregled dosad završenih zadataka
+
+## _Zaključak nakon sastanka:_ ##
+- Na ovom sastanku, tim se okupio sa sa ciljem raspodjele zadataka iz projektnog zadatka 7. Nakon što smo provjerili sve repozitorije i uvidjeli da nema kritičnih grešaka, odlučili smo raspodjeliti zadatke za ovaj projektni zadatak.
+
+* Backend: Implementirati servise za karte, rezervacije, projekcije filmove i tipove
+* Frontend: Projekat nastaviti u Reactu i koristiti ponuđene dizajn elemente
+* Desktop App: Implementacija klasa za rad sa API i prvi test uvezane aplikacije
+
+Taskovi su dodani u Issues folder te su članovi obavješteni o svojim zadacima.
+
 # Sastanak 8 - 30.04.2021 - 13:00 do 14:30
 ### **Na ovom sastanku su bili prisutni svi članovi tima.**
 
