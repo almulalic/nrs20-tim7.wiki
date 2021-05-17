@@ -1,3 +1,19 @@
+# Sastanak 11 - 16.04.2021 - 18:00 do 20:00
+### **Na ovom sastanku su bili prisutni svi članovi tima.**
+
+## _Tačke dnevnog reda:_
+* Pregled dosad završenih zadataka
+- Raspodjela zadataka za projektne aplikacije
+
+## _Zaključak nakon sastanka:_ ##
+- Na ovom sastanku, tim se okupio sa sa ciljem pregleda urađenog posla kao i raspodjele zadataka za projektne aplikacije. Desktop aplikacija i API napreduju solidno dok web aplikacija zaostaje te smo odlučili više se fokusirati na nju. Članovi su upoznati sa djelovima projekta na kojim ne rade i podjeljeni su zadaci za narednu sedmicu. Pošto smo od ranije uradili nginx konfiguraciju i SSL certifikat imali smo minimalne izmjene za projektni zadatak 8.
+
+* Backend: Implementirati multitenant sistem i DTO klasa za pregled u desktop aplikaciji
+* Frontend: Projekat nastaviti u Reactu i koristiti ponuđene dizajn elemente
+* Desktop App: Implementirati dodavanje filmova za  zaposlenike
+
+Taskovi su dodani u Issues folder te su članovi obavješteni o svojim zadacima.
+
 # Sastanak 9 - 09.04.2021 - 18:00 do 20:00
 ### **Na ovom sastanku su bili prisutni svi članovi tima.**
 
